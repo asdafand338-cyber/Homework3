@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="13.06.26 практика/13.06.26 практика.vcxproj" />
+  <Project Path="14.06.26 практика/14.06.26 практика.vcxproj" />
+  <Project Path="14.06.26 самостійна/14.06.26 самостійна.vcxproj" />
+  <Project Path="20.06.26 практична/20.06.26 практична.vcxproj" />
+  <Project Path="20.06.26 самостійна/20.06.26 самостійна.vcxproj" />
+  <Project Path="21.06.26 практика/21.06.26 практика.vcxproj" />
+  <Project Path="21.06.26 самостінйа/21.06.26 самостінйа.vcxproj" />
+  <Project Path="Homework3/Homework3.vcxproj" />
+</Solution>
